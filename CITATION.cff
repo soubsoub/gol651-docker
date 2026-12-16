@@ -1,18 +1,45 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "GOL651 – Docker Environment for Decision Support Systems Design"
+
+message: >-
+  Si vous utilisez ce logiciel, veuillez le citer comme indiqué ci-dessous.
+  If you use this software, please cite it as indicated below.
+
+title: >-
+  GOL651 – Environnement Docker pour la conception
+  d’outils d’aide à la décision |
+  Docker Environment for Decision Support Systems Design
+
 type: software
+
 authors:
   - family-names: Montecinos
     given-names: Julio César
     affiliation: "École de technologie supérieure (ÉTS)"
+
 repository-code: "https://github.com/soubsoub/gol651-docker"
+
 license: MIT
+
+abstract: >-
+  Environnement pédagogique et informatique reproductible destiné
+  à la conception d’outils d’aide à la décision, intégrant Python,
+  l’optimisation mathématique, les bases de données et les
+  applications Web.
+
+  Reproducible educational and computational environment for
+  decision support systems design, integrating Python,
+  mathematical optimization, databases and web applications.
+
 keywords:
-  - decision support systems
-  - operations research
-  - mathematical optimization
-  - Python
   - Docker
-  - engineering education
-  - computational reproducibility
+  - Python
+  - Decision support systems
+  - Aide à la décision
+  - Operations research
+  - Recherche opérationnelle
+  - Mathematical optimization
+  - Optimisation mathématique
+  - Computational reproducibility
+  - Reproductibilité computationnelle
+  - Engineering education
+  - Enseignement du génie
