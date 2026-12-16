@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GOL651 – Docker Environment for Decision Support Systems Design"
+type: software
+authors:
+  - family-names: Montecinos
+    given-names: Julio César
+    affiliation: "École de technologie supérieure (ÉTS)"
+repository-code: "https://github.com/soubsoub/gol651-docker"
+license: MIT
+keywords:
+  - decision support systems
+  - operations research
+  - mathematical optimization
+  - Python
+  - Docker
+  - engineering education
+  - computational reproducibility
